@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inextrix Offerings Clone</title>
+    <style>/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f9fbfd;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+    color: #1d1b4c;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    color: #d90b6b; /* Gradient simulation */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+}
+
+.nav-links li i {
+    font-size: 10px;
+    margin-left: 5px;
+    color: #777;
+}
+
+.btn-talk {
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    
+}
+
+.btn-talk:hover {
+    background-color: #004494;
+}
+
+/* Offerings Section */
+.offerings-section {
+    max-width: 1300px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.header-text h1 {
+    color: #1d1b4c;
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.header-text p {
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Grid Layout */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 Columns */
+    gap: 30px;
+}
+
+/* Responsive: 1 Column on Mobile */
+
+
+/* Card Styling */
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    text-align: left;
+    transition: transform 0.3s ease;
+    border: 1px solid #f0f0f0;
+}
+
+
+
+.card h2 {
+    color: #1d1b4c;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card .description {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    min-height: 75px; /* Aligns buttons across cards */
+}
+
+/* Tech Stack Icons */
+.tech-stack {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tech-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.tech-item span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Circle Icon Styling */
+.circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    background: #fff;
+    font-weight: bold;
+}
+
+/* Custom Colors for Icons/Text inside circles */
+.circle.blue { color: #007bff; }
+.circle.orange { color: #fd7e14; }
+.circle.green { color: #28a745; }
+.circle.red { color: #dc3545; }
+.circle.yellow { color: #ffc107; }
+.circle.purple { color: #6f42c1; }
+.circle.black { color: #333; }
+.circle.grey { color: #666; }
+.circle.multi { 
+    background: linear-gradient(45deg, #ff0000, #0000ff);
+   
+}</style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-shapes"></i></span> INEXTRIX
+        </div>
+        <ul class="nav-links">
+            <li>Services <i class="fa-solid fa-chevron-down"></i></li>
+            <li>Solutions <i class="fa-solid fa-chevron-down"></i></li>
+            <li>Our Products <i class="fa-solid fa-chevron-down"></i></li>
+            <li>Hire Developers <i class="fa-solid fa-chevron-down"></i></li>
+            <li>About <i class="fa-solid fa-chevron-down"></i></li>
+        </ul>
+        <button class="btn-talk">Let's Talk</button>
+    </nav>
+
+    <section class="offerings-section">
+        <div class="header-text">
+            <h1>Our Offerings</h1>
+            <p>Our subject matter experts and technical specialists ensure to give you the benefit of transformative technologies, impressive scale, and supersonic speed.</p>
+        </div>
+
+        <div class="grid-container">
+            
+            <div class="card">
+                <h2>VoIP Development</h2>
+                <p class="description">Quality communication propels ambitions and growth in organizations. We build sustainable, scalable, and brilliant real time communication tools that match your vision and business goals with our tailored VoIP development services.</p>
+                <div class="tech-stack">
+                    <div class="tech-item"><div class="circle blue">FS</div><span>Freeswitch</span></div>
+                    <div class="tech-item"><div class="circle orange"><i class="fa-solid fa-asterisk"></i></div><span>Asterisk</span></div>
+                    <div class="tech-item"><div class="circle green">OS</div><span>Opensips</span></div>
+                    <div class="tech-item"><div class="circle green">K</div><span>Kamailio</span></div>
+                    <div class="tech-item"><div class="circle multi"><i class="fa-solid fa-globe"></i></div><span>WebRTC</span></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Mobile App Development</h2>
+                <p class="description">Extend your reach and clientele with highly engaging mobile applications that fuel up returns and business adaptability. Our native and cross platform mobile app development transforms dreams into amplified revenue generation.</p>
+                <div class="tech-stack">
+                    <div class="tech-item"><div class="circle green"><i class="fa-brands fa-android"></i></div><span>Android</span></div>
+                    <div class="tech-item"><div class="circle black"><i class="fa-brands fa-apple"></i></div><span>iOS</span></div>
+                    <div class="tech-item"><div class="circle blue"><i class="fa-brands fa-react"></i></div><span>React Native</span></div>
+                    <div class="tech-item"><div class="circle blue"><i class="fa-solid fa-paper-plane"></i></div><span>Flutter</span></div>
+                    <div class="tech-item"><div class="circle purple">PWA</div><span>Progressive Web</span></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Web Development</h2>
+                <p class="description">Reduce bounce rates, increase navigation, and improve returning visitors. Bring out the best for your digital presence with an enchanting web app, website, and web products built by the industry's leading web development company.</p>
+                <div class="tech-stack">
+                    <div class="tech-item"><div class="circle blue"><i class="fa-brands fa-react"></i></div><span>React</span></div>
+                    <div class="tech-item"><div class="circle red"><i class="fa-brands fa-angular"></i></div><span>Angular</span></div>
+                    <div class="tech-item"><div class="circle green"><i class="fa-brands fa-node-js"></i></div><span>node.js</span></div>
+                    <div class="tech-item"><div class="circle orange"><i class="fa-brands fa-laravel"></i></div><span>Laravel</span></div>
+                    <div class="tech-item"><div class="circle yellow"><i class="fa-brands fa-js"></i></div><span>Javascript</span></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>DevOps Services</h2>
+                <p class="description">Propel your business scale by harmonizing development and operational jobs to build the best quality products and solutions within the shortest time and gain a competitive advantage with our strategic and outstanding DevOps services.</p>
+                <div class="tech-stack">
+                    <div class="tech-item"><div class="circle grey"><i class="fa-brands fa-jenkins"></i></div><span>Jenkins</span></div>
+                    <div class="tech-item"><div class="circle blue"><i class="fa-brands fa-docker"></i></div><span>Docker</span></div>
+                    <div class="tech-item"><div class="circle black"><i class="fa-brands fa-git-alt"></i></div><span>Git</span></div>
+                    <div class="tech-item"><div class="circle black">A</div><span>Ansible</span></div>
+                    <div class="tech-item"><div class="circle blue"><i class="fa-solid fa-dharmachakra"></i></div><span>Kubernetes</span></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-size: 30px;
+            
+
+
+        }
+        .layout{
+            width: 100wh;
+            height: 100vh;
+            background-color: beige;
+            display: grid;
+            gap: 5px;
+            
+            /* border: 2px solid black; */
+        }
+        .header{
+            grid-column: 1/4;
+            background-color: aqua;
+        }
+        .aside1{
+            background-color: blue;
+            grid-column: 1;
+            grid-row: 2/4;
+        }
+        .aside2{
+            background-color: red;
+            grid-column: 3;
+            grid-row: 2/4;
+        }
+        
+        
+        .footer{
+            background-color: yellow;
+            grid-column: 1/4;
+        }
+
+        .section{
+            background-color: orangered;
+        }
+        .main{
+            background-color: blueviolet;
+        }
+        .box{
+            padding: 10px;
+            /* background-color: black; */
+            /* color: azure ; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: black;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <div class="box header">header</div>
+        <div class="box aside1">aside1</div>
+        <div class="box section">section</div>
+        <div class="box main">main</div>
+             <div class="box aside2">aside2</div>
+        <div class="box footer">footer</div>
+    </div>
+</body>
+</html>

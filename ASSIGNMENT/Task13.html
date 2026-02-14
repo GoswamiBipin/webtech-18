@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature's Gallery</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Verdana:wght@700&display=swap');
+
+        body {
+            font-family: 'Verdana', sans-serif;
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Header Style */
+        .header {
+            background-color: black;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 8px;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        /* Grid Container */
+        .gallery-container {
+            display: grid;
+            width: 100%;
+            max-width: 1000px;
+            height: 600px; /* Fixed height to maintain aspect ratio */
+            /* Grid Definition:
+               Columns: 
+                 1fr (Icebergs) 
+                 1fr (Rain) 
+                 1.2fr (Beach) 
+                 3.5fr (Mountains - approx 50% of total width)
+               Rows: 
+                 1.2fr (Jungles) 
+                 1.5fr (Desert/Beach start) 
+                 1fr (Ice/Rain/Beach end)
+            */
+            grid-template-columns: 1fr 1fr 1.2fr 3.5fr;
+            grid-template-rows: 1.2fr 1.5fr 1fr;
+            gap: 2px; /* Small gap between images */
+            background-color: white; /* Gap color */
+        }
+
+        /* General Item Styles */
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Label Styles */
+        .label {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+             background: rgba(36, 53, 83, 0.25); /* Semi-transparent white */
+            /* backdrop-filter: blur(2px); Slight blur for readability */
+            padding: 8px 20px;
+            border-radius: 6px;
+            color: white;
+            font-size: 1.2rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+            white-space: nowrap;
+            z-index: 10;
+        }
+
+        /* Specific Item Placements */
+        
+        /* Jungles: Top Left, spans 3 columns */
+        .item-jungles {
+            grid-column: 1 / 4;
+            grid-row: 1 / 2;
+        }
+
+        /* Mountains: Right side, spans full height */
+        .item-mountains {
+            grid-column: 4 / 5;
+            grid-row: 1 / 4;
+        }
+
+        /* Desert: Middle Left, spans 2 columns */
+        .item-desert {
+            grid-column: 1 / 3;
+            grid-row: 2 / 3;
+        }
+
+        /* Beach: Middle/Bottom strip, spans 1 column, 2 rows */
+        .item-beach {
+            grid-column: 3 / 4;
+            grid-row: 2 / 4;
+        }
+
+        /* Icebergs: Bottom Left */
+        .item-icebergs {
+            grid-column: 1 / 2;
+            grid-row: 3 / 4;
+        }
+
+        /* Rain: Bottom Middle-Left */
+        .item-rain {
+            grid-column: 2 / 3;
+            grid-row: 3 / 4;
+        }
+
+        /* Label Tweaks for smaller boxes */
+        .item-icebergs .label, .item-rain .label {
+            font-size: 1rem;
+            padding: 5px 10px;
+            top: 10px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="header">Nature's Gallery</div>
+
+    <div class="gallery-container">
+        
+        <div class="gallery-item item-jungles">
+            <div class="label">Jungles</div>
+            <img src="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?q=80&w=2074&auto=format&fit=crop" alt="Jungles">
+        </div>
+
+        <div class="gallery-item item-mountains">
+            <div class="label">Mountains</div>
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=2070&auto=format&fit=crop" alt="Mountains">
+        </div>
+
+        <div class="gallery-item item-desert">
+            <div class="label">Desert</div>
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?q=80&w=2070&auto=format&fit=crop" alt="Desert">
+        </div>
+
+        <div class="gallery-item item-beach">
+            <div class="label">Beach</div>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2073&auto=format&fit=crop" alt="Beach">
+        </div>
+
+        <div class="gallery-item item-icebergs">
+            <div class="label">Icebergs</div>
+            <img src="https://images.unsplash.com/photo-1506362846467-b5055b88f349?q=80&w=2070&auto=format&fit=crop" alt="Icebergs">
+        </div>
+
+        <div class="gallery-item item-rain">
+            <div class="label">Rain</div>
+            <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?q=80&w=2070&auto=format&fit=crop" alt="Rain">
+        </div>
+
+    </div>
+
+</body>
+</html>

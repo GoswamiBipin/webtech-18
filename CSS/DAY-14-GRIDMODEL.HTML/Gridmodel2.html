@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+
+
+        }
+        .layout{
+            width: 100wh;
+            height: 100vh;
+            background-color: beige;
+            display: grid;
+            gap: 20px;
+            /* border: 2px solid black; */
+        }
+        .header{
+            grid-column: 1/4;
+        }
+        .aside{
+            grid-row: 2/4;
+            
+        }
+        .section{
+            grid-column: 2/4;
+        }
+        .main{
+            grid-column: 2/4;
+        }
+        .footer{
+            grid-column: 1/4;
+        }
+
+        .box{
+            padding: 20px;
+            background-color: black;
+            color: azure ;
+            
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            
+
+        }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <div class="box header">header</div>
+        <div class="box aside">aside</div>
+        <div class="box section">section</div>
+        <div class="box main">main</div>
+        <div class="box footer">footer</div>
+    </div>
+</body>
+</html>

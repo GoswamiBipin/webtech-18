@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Grid Layout</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            padding: 10px;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        /* --- 1. PARENT GRID (The 3 main columns) --- */
+        .parent {
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr; /* Left (small), Center (big), Right (small) */
+            gap: 8px; /* The white space between items */
+            height: 100%;
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* --- 2. LEFT COLUMN STRUCTURE --- */
+        .col-left {
+            display: grid;
+            grid-template-rows: 1fr 2.5fr; /* Top is small, bottom is tall */
+            gap: 8px;
+        }
+
+        /* --- 3. CENTER COLUMN STRUCTURE --- */
+        .col-center {
+            display: grid;
+            grid-template-rows: 4fr 1fr; /* Main image is huge, bottom bar is small */
+            gap: 8px;
+        }
+        /* The bottom row of center needs its own split */
+        .center-bottom {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Split evenly */
+            gap: 8px;
+        }
+
+        /* --- 4. RIGHT COLUMN STRUCTURE --- */
+        .col-right {
+            display: grid;
+            grid-template-rows: 0.6fr 3fr; /* Top is very small, form is very tall */
+            gap: 8px;
+        }
+
+        /* --- STYLING (Images, Text, Form) --- */
+        .box {
+            position: relative;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-color: #222; /* Fallback color */
+        }
+
+        /* Dark overlay for text labels */
+        .label {
+            background-color: rgba(0,0,0,0.6);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            z-index: 2;
+        }
+
+        /* Specific Images (using Unsplash placeholders) */
+        #img-weight { background-image: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600'); }
+        #img-agility { background-image: url('https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?auto=format&fit=crop&w=600'); }
+        #img-main { background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000'); }
+        #img-goal { background-image: url('https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=400'); }
+        #img-start { background-image: url('https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=400'); }
+        #img-programs { background-image: url('https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=600'); }
+
+        /* Main Title Style */
+        .main-title {
+            font-size: 4rem;
+            color: white;
+            font-weight: 800;
+            text-transform: uppercase;
+            background: rgba(0,0,0,0.4);
+            padding: 20px 0;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Form Styling */
+        .form-box {
+            background-color: #1a1a1a;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            justify-content: center;
+        }
+        .form-header {
+            background-color: #ccc;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 4px;
+            border: none;
+        }
+        textarea { height: 80px; resize: none; }
+        .btn {
+            background-color: #c00;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            align-self: flex-end;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="parent">
+        
+        <div class="col-left">
+            <div class="box" id="img-weight"><span class="label">Weight Training</span></div>
+            <div class="box" id="img-agility"><span class="label">Agility Training</span></div>
+        </div>
+
+        <div class="col-center">
+            <div class="box" id="img-main">
+                <h1 class="main-title">Fitness</h1>
+            </div>
+            <div class="center-bottom">
+                <div class="box" id="img-goal"><span class="label">Goal Setting</span></div>
+                <div class="box" id="img-start"><span class="label">Get Started</span></div>
+            </div>
+        </div>
+
+        <div class="col-right">
+            <div class="box" id="img-programs"><span class="label">Training Programs</span></div>
+            
+            <div class="form-box">
+                <div class="form-header">Register Here</div>
+                <input type="text" placeholder="Name">
+                <input type="email" placeholder="Email Address">
+                <textarea placeholder="Message..."></textarea>
+                <button class="btn">Send Now</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

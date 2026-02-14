@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.box{
+    width: 100px;
+    height: 100px;
+    border: 2px solid red;
+    background-color: beige;
+    
+    color: white;
+    margin: 20px;
+    line-height: 100px;
+    text-align: center;
+}
+
+#box1{
+    /*only apply for right   */
+    padding-right: 10px;
+}
+#box2{
+    /*only apply for bottom   */
+    padding-bottom: 20px;
+}
+#box3{
+    /*only apply for left   */
+    padding-left: 30px;
+
+}
+
+#box4{
+    /*only apply for top  */
+    padding-top: 40px;
+}
+
+#box5{
+    /*trbl -all sides   */
+
+    padding: 10px 20px 30px 40px;
+}
+
+
+#box6{
+    /*10px-top 20px-left and right ,30px-bottom   */
+padding: 10px 20px 30px;
+}
+
+#box7{
+    /*only apply for top-bottom and left-right   */
+    padding: 10px 50px;
+}
+
+    </style>
+</head>
+<body>
+    <h1>Box model in css</h1>
+    <div class="box" id="box1">box-1</div>
+    <div class="box" id="box2">box-2</div>
+    <div class="box" id="box3">box-3</div>
+    <div class="box" id="box4">box-4</div>
+    <div class="box" id="box5">box-5</div>
+    <div class="box" id="box6">box-6</div>
+    <div class="box" id="box7">box-7</div>
+    <div class="box" id="box8">box-8</div>
+</body>
+</html>

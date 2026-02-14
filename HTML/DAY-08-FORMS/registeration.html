@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <fieldset>
+            <legend>
+                <h1>registeration form</h1>
+            </legend>
+            <table>
+                <tr>
+                    <td><label for="firstname">FIRSTNAME:</label></td>
+                    <td><input type="text" id="firstname"></td>
+                </tr>
+                <tr>
+                    <td><label for="lastname">LASTNAME:</label></td>
+                    <td><input type="text" id="lastname"></td>
+                </tr>
+                <tr>
+                    <td><label for="date">dob</label></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td><label for="">Gender</label></td>
+                    <td><input type="radio" name="gender" id="">male
+                        <input type="radio" name="gender" id="">female
+                        <input type="radio" name="gender" id="">others
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="">skills:</label></td>
+                    <td><label for="html">
+                            <input type="checkbox" id="html">html
+                        </label>
+                        <label for="css">
+                            <input type="checkbox" id="css">css
+                        </label>
+                        <label for="js">
+                            <input type="checkbox" id="js">js
+                        </label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="">select your course</label></td>
+                    <td><select name="" id="course">
+                            <option value="" disabled selected>--select any course</option>
+                            <option value="">html</option>
+                            <option value="">css</option>
+                            <option value="">js</option>
+                        </select></td>
+                </tr>
+                <tr>
+                    <td><label for="price">Course price</label></td>
+                    <td>m<input type="range" name="" id="price" min="15000" max="45000" step="10000">35000</td>
+                </tr>
+                <tr>
+                    <td><label for="">select pl for language</label></td>
+                    <td>
+                        <input type="text" list="lang"><datalist id="lang">
+                            <option value="english"></option>
+                            <option value="hindi"></option>
+                            <option value="gujarati"></option>
+                            <option value=" bengali"></option>
+                        </datalist></td>
+                </tr>
+                <tr>
+                    <td><label for="">address</label></td>
+                    <td><textarea name="" id=""></textarea></td>
+                </tr>
+                <tr>
+                    <td><label for="">Resume file</label></td>
+                    <td><input type="file"  name ="" id="" accept=".pdf"></td>
+
+                </tr>
+
+                <tr>
+                    <td><label for="t&c">Term and condition:</label></td>
+                    <td><input type="checkbox" id="" name="">term&con</td>
+                </tr>
+                <tr>
+                    
+                    <td><input type="submit" value="submit"></td>
+                    <td><input type="reset" value="reset"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+    </form>
+</body>
+
+</html>

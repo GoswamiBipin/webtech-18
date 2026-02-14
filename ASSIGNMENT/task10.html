@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Width Image</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            text-align: center;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        #head {   /* FIX: Changed name to match the HTML id */
+            background-image: url("https://www.shutterstock.com/image-photo/hand-holding-house-banner-buying-260nw-2256898911.jpg");
+            
+            /* KEY CHANGE: 100vw means 100% of the screen width */
+            width: 100vw; 
+            
+            height: 100px; /* I increased this so you can see it better */
+            
+            /* KEY CHANGE: 'cover' makes the image stretch to fill the box */
+            background-size: cover; 
+            
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+h1{
+    font-size: 30px;
+    padding: 20px;
+    
+}
+p{
+    font-size: 20px;
+    
+}
+
+.parent{
+    width:400px ;
+    height: 500px;
+    border: 0px solid transparent;
+        margin: 10px;
+        
+   
+}
+
+.box{
+    width: 400px;
+        height: 200px;
+        border: 1px solid transparent;
+        display: inline-block;
+        margin: 10px 5px;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-color: black;
+        box-sizing: border-box;
+        padding: 0px;
+    
+    
+}
+
+#box1{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnGjn8ETRuEJadYkkpiXJWoA0N7cPzUAPk5g&s");
+}
+
+#box2{
+background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh-zHiebsAfLXk2gg0eZWeVLLn-tRW9DXskg&s);
+}
+
+#box3{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4RoyAgJiUEGigbSAL9slSQ3gx2q5ui7mA5A&s);
+}
+#box4{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrT_peEwXmNxZlhyj3gsiCVN06D_UnMByPhQ&s);
+}
+#box5{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_u-A574HGsRuKSHOfOYoZObTonWw3JW_36g&s);
+}
+#box6{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEt93UaaO1fSG4MfnZpcYn21pd95M1cOpUJw&s);
+}
+#box7{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSUsLaZ9rfKdq_V_Orellsj20Cg3M9_9LVlg&s);
+}
+#box8{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4RoyAgJiUEGigbSAL9slSQ3gx2q5ui7mA5A&s);
+}
+
+
+.rent{
+     width: 100px;
+        height: 25px;
+        color: white;
+        background-color: red;
+        margin: 4px ;
+        border-radius: 5px;
+}
+
+.sale{
+    background-color: aqua;
+    width: 100px;
+    height: 25px;
+    border-radius: 5px;
+    margin: 4px;
+}
+.innerbox {
+        border: 1px solid transparent;
+        width: 300px;
+        height: 150px;
+        background-color: rgb(0, 0, 0, 0.5);
+        margin: 15px 50px;
+        box-sizing: border-box;
+        
+      }
+
+    </style>
+</head>
+<body>
+    <div id="head"></div>
+
+    <h1>Recent Properties</h1>
+    <p>Discover how much the latest properties have been sold for</p>
+
+    <div class="parent">
+        <div class="box" id="box1">
+            <p class="rent">For Rent</p>
+            <div class="innerbox">
+                <p class="name">Rohit sharma</p>
+                <p>📍Ahemdabad,GJ 382480</p>
+                <button>$31000/month</button>
+            </div>
+        </div>
+        <div class="box" id="box2">
+            <p class="sale">For sale</p>
+            <div class="innerbox">
+                <p class="name">Rohit sharma</p>
+                <p>📍Ahemdabad,GJ 382480</p>
+                <button>$31000/month</button>
+        </div>
+        <div class="box" id="box3">
+            <p class="rent">For Rent</p>
+            <div class="innerbox">
+                <p class="name">Rohit sharma</p>
+                <p>📍Ahemdabad,GJ 382480</p>
+                <button>$31000/month</button>
+        </div>
+        <div class="box" id="box4">
+            <p class="sale">For sale</p>
+            <div class="innerbox">
+                <p class="name">Rohit sharma</p>
+                <p>📍Ahemdabad,GJ 382480</p>
+                <button>$31000/month</button>
+        </div>
+        <div class="box" id="box5">
+            <p class="rent">For Rent</p>
+            <div class="innerbox">
+                <p class="name">Rohit sharma</p>
+                <p>📍Ahemdabad,GJ 382480</p>
+                <button>$31000/month</button>
+        </div>
+        <div class="box" id="box6">
+            <p class="sale">For sale</p>
+            <div class="innerbox">
+                <p class="name">Rohit sharma</p>
+                <p>📍Ahemdabad,GJ 382480</p>
+                <button>$31000/month</button>
+        </div>
+        <div class="box" id="box7">
+            <p class="rent">For Rent</p>
+            <div class="innerbox">
+                <p class="name">Rohit sharma</p>
+                <p>📍Ahemdabad,GJ 382480</p>
+                <button>$31000/month</button>
+        </div>
+        <div class="box" id="box8">
+            <p class="sale">For sale</p>
+            <div class="innerbox">
+                <p class="name">Rohit sharma</p>
+                <p>📍Ahemdabad,GJ 382480</p>
+                <button>$31000/month</button>
+        </div>
+    </div>
+</body>
+</html>

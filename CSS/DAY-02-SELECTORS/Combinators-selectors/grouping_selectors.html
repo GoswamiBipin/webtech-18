@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grouping Selectors Example</title>
+    <style>
+        /* --- 1. GROUPING SELECTOR --- */
+        /* Instead of writing this 3 times, we write it once using commas */
+        h1, h2, .btn {
+            font-family: 'Verdana', sans-serif;
+            color: white;
+            background-color: navy;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        /* --- 2. INDIVIDUAL STYLES --- */
+        /* You can still style them individually for specific differences */
+        h1 {
+            font-size: 30px;
+        }
+
+        h2 {
+            font-size: 20px;
+            background-color: purple; /* Overrides the navy blue from the group */
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            cursor: pointer;
+            border: 2px solid yellow;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>I am Heading 1</h1>
+
+    <h2>I am Heading 2</h2>
+
+    <p>I am a normal paragraph. I am NOT in the group, so I look plain.</p>
+
+    <a href="#" class="btn">I am a Button</a>
+
+</body>
+</html>

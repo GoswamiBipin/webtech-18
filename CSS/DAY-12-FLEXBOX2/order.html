@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+.parent{
+     width: 450px;
+            height: 400px;
+            background-color: aqua;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: center;
+
+}
+
+        .child{
+            width: 100px;
+            height: 100px;
+            background-color: black;
+            border: 1px solid black;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+        }
+
+        #class1{
+            order: 1;
+        }
+        #class2{
+            order: 0;
+        }
+         /* #child3{
+            order: 5;
+        }
+         #child4{
+            order: 3;
+        }
+         #child5{
+            order: 0;
+        } */
+         
+    </style>
+
+</head>
+<body>
+    <h1>Flex Child Property:order</h1>
+    <div class="parent">
+        <div class="child" id="class1">1child</div>
+        <div class="child" id="class2">2child</div>
+        <div class="child" id="class3">3child</div>
+        <div class="child" id="class4">4child</div>
+        <div class="child" id="class5">5child</div>
+    </div>
+</body>
+</html>

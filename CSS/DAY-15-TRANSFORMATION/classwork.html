@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Combined Real Estate & Animation Demo</title>
+    <style>
+        /* --- GLOBAL STYLES --- */
+        body {
+            padding: 40px 0;
+            margin: 0px;
+            min-height: 100vh;
+            box-sizing: border-box;
+            font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+            display: flex;
+            flex-direction: column; /* Stack the two examples vertically */
+            align-items: center;
+            gap: 50px; /* Space between the two examples */
+            background-color: #f4f4f4;
+        }
+
+        /* --- SECTION 1: CARD LAYOUT STYLES --- */
+        .parent {
+            width: 80%;
+            height: 70vh;
+            background-color: white;
+            box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            transition: all 0.5s linear;
+        }
+
+        .child {
+            width: 27%;
+            height: 80%;
+            padding: 20px;
+            border-radius: 15px;
+            transition: all 0.2s linear;
+            box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+            box-sizing: border-box; /* Added to keep padding inside width */
+            cursor: pointer;
+        }
+
+        /* Specific Child Colors */
+        .child:nth-child(1) {
+            background-color: #f9b3dd;
+            border-bottom: 5px solid #f97cc7;
+        }
+
+        .child:nth-child(2) {
+            background-color: #e6dcfd;
+            border-bottom: 5px solid #c5b2f2;
+        }
+
+        .child:nth-child(3) {
+            background-color: #ffd1ac;
+            border-bottom: 5px solid #fac090;
+        }
+
+        /* Typography */
+        .child h1 {
+            font-size: 22px;
+            font-weight: 500;
+            margin-bottom: -10px;
+        }
+
+        .child p {
+            color: black;
+            margin-bottom: 20px;
+        }
+
+        /* Image Container */
+        .sub-child {
+            width: 100%;
+            height: 70%;
+            border-radius: 20px;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            overflow: hidden;
+            transition: all 0.4s linear;
+        }
+
+        /* Images */
+        #sub-child1 {
+            background-image: url(https://notionmind.com/_next/static/media/Alcon.f81de2a4.webp);
+        }
+
+        #sub-child2 {
+            background-image: url(https://notionmind.com/_next/static/media/abad.862315ac.webp);
+        }
+
+        #sub-child3 {
+            background-image: url(https://notionmind.com/_next/static/media/Alcon.f81de2a4.webp);
+        }
+
+        /* Hover Effects for Section 1 */
+        .child:nth-child(1):hover {
+            background-color: #f97cc7;
+        }
+
+        .child:nth-child(2):hover {
+            background-color: #c5b2f2;
+        }
+
+        .child:nth-child(3):hover {
+            background-color: #fac090;
+        }
+
+        .child:hover .sub-child {
+            background-size: 130%; /* Zoom effect */
+        }
+
+
+        /* --- SECTION 2: SCALE DEMO STYLES --- */
+        .demo-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .box {
+            height: 400px;
+            width: 500px;
+            background-color: violet;
+            transition: all 2s linear;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        
+        .box h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        /* Renamed from .child to .inner-box to avoid conflict */
+        .inner-box {
+            width: 80%;
+            height: 200px;
+            background-color: black;
+            transition: transform 0.5s ease; /* Added transition for smoothness */
+        }
+
+        /* Hover Effect for Section 2 */
+        .box:hover .inner-box {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="parent">
+        <div class="child">
+            <h1>Real Estate</h1>
+            <p>Enterprise, Process Automation</p>
+            <div class="sub-child" id="sub-child1"></div>
+        </div>
+        <div class="child">
+            <h1>Facility Management</h1>
+            <p>Enterprise, Solutions</p>
+            <div class="sub-child" id="sub-child2"></div>
+        </div>
+        <div class="child">
+            <h1>Healthcare</h1>
+            <p>Enterprise, Digital Transformation</p>
+            <div class="sub-child" id="sub-child3"></div>
+        </div>
+    </div>
+
+    <hr style="width: 80%; border: 1px solid #ccc;">
+
+    <div class="demo-section">
+        <h1>Translate/Scale Property Demo</h1>
+        <div class="box">
+            <h2>Hover Me</h2>
+            <div class="inner-box"></div>
+        </div>
+    </div>
+
+</body>
+</html>

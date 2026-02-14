@@ -1,0 +1,201 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+        <style>
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                
+            }
+            header{
+                /* border: 2px solid black; */
+                display: flex;
+                justify-content: space-between;
+                padding: 0px 100px;
+                border: none;
+                height: 90px;
+                  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+            }
+
+            nav{
+                justify-content: space-evenly;
+                align-items:center;
+                /* border: 2px solid black; */
+                display: flex;
+            width: 900px;
+                
+                padding: 8px 16px;
+                justify-content: space-between;
+               ;
+
+            } 
+
+
+            #btn{
+                color: white;
+                background-color:#F57C00;
+                padding: 10px;
+                /* margin: 40px; */
+                border-radius: 10%;
+                font-size: 17px;
+                border: none;
+
+                
+            }
+
+    ul{
+        display: flex;
+        /* width: 500px; */
+    /* justify-content: space-evenly; */
+                align-items: center;
+                /* border: 1px solid black; */
+            
+                list-style: none;
+                gap: 30px;
+                
+                
+    }
+
+    a{
+        text-decoration: none;
+        font-weight: 400;
+        font-size:25px;
+        color: black;
+        padding: 8px 8px 8px 10px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    li{
+        text-decoration: none;
+        
+        
+        
+    }
+
+    img{
+        
+        /* border: 2px solid red; */
+        padding: 20px;
+
+        /* height: 50px; */
+        align-items: center;
+        justify-content: center;
+        margin:0px,50px,0px,100px;
+        margin: 10px,0px;
+        
+        
+        
+        
+    }
+    span{
+        color: #F57C00;
+    }
+
+    
+
+    .hero{
+        
+        position: relative;
+    height:90vh; /* Takes up most of the screen height */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 40px;
+    color: white;
+     background-image: url(https://zerotimesolutions.com/assets/images/hero-banner.png);
+    background-repeat: no-repeat;
+    background-size: cover;    /* Ensures image covers the whole box */
+    background-position: center;
+    background: linear-gradient(
+        rgba(7, 16, 34, 0.5), /* Blue overlay color */
+        rgba( #11243c, 61, 76, 0.6)
+    ), url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+   
+    }
+
+
+.hero-content h1{
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    max-width: 700px;
+    
+}
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px; /* Space below paragraph */
+    max-width: 800px; 
+    /* border: 2px solid black;   Stops the line from getting too long */
+}
+
+    .hero-content {
+    display: flex;
+    flex-direction: column;  /* <--- THIS IS THE KEY FIX */
+    justify-content: center;
+    align-items: center;
+    text-align: center;      /* Centers the text inside the column */
+    
+    /* Sizing constraints to keep it readable */
+    max-width: 900px;        
+    padding: 20px;
+    
+    font-size: 25px;
+    height: 100%;            /* Adjusted to fill the parent .hero */
+    font-family: "Poppins", sans-serif;
+}
+
+   .bt{
+        background-color: #F57C00;
+        color: white;
+        padding: 20px 20px;
+        border-radius: 10px;
+        width: 200px;
+        border: none;
+    }
+    
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <aside><img src="https://zerotimesolutions.com/assets/images/black-logo-zerotime.svg" alt=""></aside>
+            <nav>
+                
+                <ul>
+                    <li><a href=""><span>Home</span></a></li>
+                    <li><a href="">About</a>
+                    <li><a href="">Services</a></li>
+                    <li><a href="">Carrer</a></li>
+                    <li><a href="">Contact us</a></li>
+                </ul>
+                <button id="btn">Join Us</button>
+            </nav>
+            
+        </header>
+
+        <main>
+            <div class="hero">
+            <div class="hero-content">
+            <h1>
+                Building the <span class="highlight">Future</span> of <span class="highlight">Website</span> & Mobile Apps, TODAY!
+            </h1>
+            <p>
+                Engineer your ideas into digital products & resolve your technical setback to win the market competition with our app developers and design wizards!
+            </p>
+            <button class="bt">get started</button>
+        </div>
+            </div>
+
+            
+        </main>
+    </body>
+    </html>

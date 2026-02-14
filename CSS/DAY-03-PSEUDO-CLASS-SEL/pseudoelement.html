@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        p::first-letter{
+            color: red;
+        }
+
+        p::first-line{
+            background-color: blue;
+            color: white;
+        }
+
+        #para2::after{
+     content: "end";
+    color: aqua;
+        }
+
+        #para2::before{
+            content: "hello bhaiyo";
+            color: blueviolet;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <h1>5.pseudo element Selector</h1>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, rem aperiam velit inventore quia tempore consectetur maiores. Molestias consectetur sunt rerum aliquam deserunt 
+        repellat debitis? Ad impedit eaque eligendi modi.
+    </p>
+
+    <p id="para2">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate fugit adipisci atque quisquam deleniti, beatae minima excepturi magnam ducimus inventore saepe non 
+        optio labore porro, cum debitis explicabo veritatis hic?
+    </p>
+</body>
+</html>

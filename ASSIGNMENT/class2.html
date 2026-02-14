@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Why Daydreamsoft - Fixed Layout</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #ffffff;
+            /* Center the fixed container */
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        /* Fixed Width Container - No Responsiveness */
+        .container {
+            width: 1400px; /* Forces a fixed width */
+            display: grid;
+            grid-template-columns: 400px 1fr; /* Fixed left column, remaining space right */
+            gap: 25px;
+        }
+
+        /* --- Column Styles --- */
+        .left-column {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .right-column {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        /* --- Card Common Styles --- */
+        .card {
+            background-color: #eff6fc; /* Light blue background matching image */
+            border-radius: 10px;
+            padding: 35px;
+            position: relative;
+        }
+
+        /* --- Typography --- */
+        h1 {
+            color: #0c3b6d;
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+
+        h2.subtitle {
+            color: #0c3b6d;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        p {
+            color: #4a6f8f;
+            line-height: 1.6;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: #0c3b6d;
+            margin-top: 15px;
+        }
+
+        .link-arrow {
+            color: #0c3b6d;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        /* --- Specific Modules --- */
+
+        /* 1. Header Box (Top Left) */
+        .header-box {
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* 2. Image Box (Bottom Left) */
+        .image-box {
+            flex-grow: 1; /* Fills the rest of the left column */
+            background-color: #ccc;
+            /* Using a placeholder that resembles the man in the suit */
+            background-image: url('https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center top;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+            min-height: 600px; /* Ensure it matches the height of the right grid */
+        }
+
+        .image-caption {
+            position: absolute;
+            bottom: 30px;
+            left: 30px;
+            right: 30px;
+            color: white;
+            font-weight: 600;
+            font-size: 18px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+            line-height: 1.4;
+        }
+
+        /* 3. Top Banner (Top Right) */
+        .top-banner {
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* 4. The 2x2 Grid (Bottom Right) */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 25px;
+            height: 100%; /* Stretch to fill height */
+        }
+
+        .stat-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="left-column">
+            <div class="card header-box">
+                <h2 class="subtitle">Why</h2>
+                <h1>Daydreamsoft?</h1>
+            </div>
+
+            <div class="image-box">
+                <div class="image-caption">
+                    Our core values drive our actions and your success.
+                </div>
+            </div>
+        </div>
+
+        <div class="right-column">
+            
+            <div class="card top-banner">
+                <p style="margin-bottom: 10px;">With over a decade of experience, we combine industry knowledge with innovative solutions to stay ahead of the curve.</p>
+                <a href="#" class="link-arrow">10+ Years in the Industry ↗</a>
+            </div>
+
+            <div class="stats-grid">
+                <div class="card stat-card">
+                    <p>Skilled experts collaborate seamlessly, combining their expertise and innovation to deliver the best results for you.</p>
+                    <div class="stat-number">75+</div>
+                </div>
+
+                <div class="card stat-card">
+                    <p>Successfully completed over 590 projects, showcasing our expertise, reliability, and commitment to delivering high-quality solutions with precision.</p>
+                    <div class="stat-number">590+</div>
+                </div>
+
+                <div class="card stat-card">
+                    <p>We proudly deliver 98.5% of our projects on time, ensuring reliability, efficiency, and a strong commitment to meeting deadlines. With our well-structured processes, expert team, and proactive approach.</p>
+                    </div>
+
+                <div class="card stat-card">
+                    <p>Over 340 clients are thrilled with our work, trusting us to consistently deliver high-quality solutions and great results they can rely on.</p>
+                    <div class="stat-number">340+</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
